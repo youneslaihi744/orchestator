@@ -24,8 +24,6 @@ async function callservices() {
 
   const json = await response1.json();
   const result1 = json;
-  console.log(result1);
-  console.log(result1.features);
 
   url=PredictURL;
   headers={};

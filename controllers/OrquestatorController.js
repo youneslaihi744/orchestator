@@ -7,7 +7,7 @@ const Fetch=require('../services/Fetch');
 function health(req, res) {
   res.json({
     status: "ok",
-    service: "orquestator"
+    service: "orchestator"
   });
 }
 async function run(req, res) {
